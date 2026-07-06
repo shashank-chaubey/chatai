@@ -1,6 +1,6 @@
-# MeetAI
+# ChatAI
 
-MeetAI is a full-stack platform for running video meetings with custom AI agents. Create an agent with its own instructions, start a recorded call, and receive a transcript and AI-generated summary when the meeting ends. You can then revisit the meeting and chat with the agent using the meeting context.
+ChatAI is a full-stack platform for running video meetings with custom AI agents. Create an agent with its own instructions, start a recorded call, and receive a transcript and AI-generated summary when the meeting ends. You can then revisit the meeting and chat with the agent using the meeting context.
 
 ## Features
 
